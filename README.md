@@ -29,6 +29,8 @@ The [all-clock overlay](results.html#clock-overlay) compares saved histories for
 
 The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
 
+The [expanded two-layer separation sweep](results.html?group=separation-spill#spillover) includes verified measurements at r = 5, 7, and 8. The grid shows the number of saved runs for each setting and links to the experiment manifest.
+
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
 ## How to read the plots
