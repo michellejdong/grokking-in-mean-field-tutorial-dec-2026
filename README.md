@@ -37,6 +37,8 @@ The [longer depth comparison](https://michellejdong.github.io/grokking-mean-fiel
 
 Training accuracy measures the pairs used for updates. Held-out accuracy measures the reserved pairs. To identify delayed generalization, look for a period when training accuracy is already high and held-out accuracy is still low, followed by a sustained held-out rise. The Results controls use thresholds such as 90% to make runs comparable. The checkpoint times, observation cutoff, and recorded curves provide the context for each threshold crossing. A low or plateaued curve describes the saved training window.
 
+In the Results tables, accuracy bars fill at 100%. Blue time bars use a logarithmic scale with a labeled maximum per table. An amber bar marks a negative value. The number in each cell gives the displayed measurement.
+
 On **Results**, start with the [modulo-59 sweep](results.html#grokking), then open [model depth](results.html#depth-pilot-results), [clock sizes](results.html#modulus-results), [neighboring primes and composites](results.html#modulus-neighbors), [Transformer curves](results.html#transformer-semi-graphs), or [fine-tuning spillover](results.html#spillover). On each chart, check the selected training fraction, richness, metric, and cutoff before comparing results. Teaching examples and recorded experiments have separate labels throughout the tutorial.
 
 ## Experiment history and tutorial updates
