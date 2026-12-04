@@ -21,6 +21,8 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 - **What happens when we change the setup?** The clock comparisons include primes and composites, with larger neighboring pairs 59/60, 61/62, 71/72, and 83/84 at richness γ = 1.25 and 4. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. It includes 80% and 90% training at richness γ = 0.75, 2, and 5. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
 - **How far does fine-tuning reach?** The spillover experiment changes one topic and measures how the other topics move. The lesson pairs that setup with a chat-style example, a frozen-kernel prediction, and a leakage map.
 
+The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
+
 ## How to read the plots
 
 Training accuracy measures the pairs used for updates. Held-out accuracy measures the reserved pairs. To identify delayed generalization, look for a period when training accuracy is already high and held-out accuracy is still low, followed by a sustained held-out rise. The Results controls use thresholds such as 90% to make runs comparable. The checkpoint times, observation cutoff, and recorded curves provide the context for each threshold crossing. A low or plateaued curve describes the saved training window.
