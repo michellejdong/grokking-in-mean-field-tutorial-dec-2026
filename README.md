@@ -27,7 +27,7 @@ The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment
 
 The [all-clock overlay](results.html#clock-overlay) compares saved histories for every measured size from 5 through 84. Choose individual clocks or toggle the 5–15 group. Use the same richness, cutoff, and accuracy target to compare peak held-out accuracy and first crossing time.
 
-The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with travel, cooking, and gardening examples.
+The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
 
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
