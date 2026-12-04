@@ -23,6 +23,8 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
 
+The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
+
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
 ## How to read the plots
