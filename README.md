@@ -33,7 +33,7 @@ The [expanded two-layer separation sweep](results.html?group=separation-spill#sp
 
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
-The [small-model replay checks](results.html#replay-review) show the uploaded Qwen pilot and weight-decay measurements alongside independent checks. The plots and tables label which measurements came from the supplied archive and which came from the fresh replays.
+The [Transformer lesson](grokking-mean-field-tutorial.html#transformer-lesson) animates weight shrinkage. [Transformer weight-decay results](results.html#transformer-weight-decay-grokking) compare recorded runs with and without decay, including the training fractions, richness settings, checkpoint times, and fresh replays. The [small language model lesson](grokking-mean-field-tutorial.html#small-language-model) follows the capital-city fine-tune step by step. [Qwen results](results.html#replay-review) compare measured and frozen-kernel leakage for all ten evaluation topics and show the independent replay.
 
 ## How to read the plots
 
