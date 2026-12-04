@@ -25,7 +25,7 @@ The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
 
-The [all-clock overlay](results.html#clock-overlay) compares saved histories for every measured size from 5 through 84. Choose individual clocks or toggle the 5–15 group. Use the same richness, cutoff, and accuracy target to compare peak held-out accuracy and first crossing time.
+The [all-clock grid](results.html?clock-range=all#modulus-results) opens with prime and composite sizes visible. A dash marks a setting with no saved run. The [all-clock overlay](results.html#clock-overlay) lets you choose individual clocks, toggle the 5–15 group, or focus on 54–59. Use the same richness, cutoff, and accuracy target to compare peak held-out accuracy and first crossing time.
 
 The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
 
