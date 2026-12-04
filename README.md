@@ -1,2 +1,30 @@
-# grokking-in-mean-field-tutorial-dec-2026
-Interactive HTML tutorial and recorded experiments on grokking, mean-field neural networks, and modular addition.
+# Grokking in Mean Field Tutorial · Dec 2026
+
+An interactive tutorial on delayed generalization in neural networks. It starts with a pixel classifier, builds up to the mean-field view of training, and uses modular addition to show how learning curves and Fourier features can tell different parts of the same story.
+
+## Open the tutorial
+
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all three HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+
+| Page | What you’ll find |
+| --- | --- |
+| [Outline](outline.html) | The research question, the experiment procedure, a short animated overview, and examples of other tasks researchers have used to study grokking. |
+| [Content](grokking-mean-field-tutorial.html) | The main lesson, with worked pixel and digit examples, equations and definitions, a particle cloud, the Fourier explanation, and a walkthrough of fine-tuning spillover. |
+| [Results](results.html) | Recorded run histories and parameter grids. Browse phase diagrams, compare model depths and clock sizes, inspect Fourier concentration, and explore Transformer and spillover experiments. |
+
+## What the experiments ask
+
+- **When does generalization come late?** The main sweep learns `(a + b) mod 59` from a subset of the ordered pairs. The mod 5 lab uses a smaller clock so you can follow the arithmetic by hand. Varying the training fraction and richness lets us compare how quickly training and held-out accuracy rise.
+- **What changes inside the model?** The Fourier panels relate held-out accuracy to the concentration of learned features in frequency space. The inverse participation ratio (IPR) summarizes that concentration. The Fourier and accuracy views can show different measurements from the same run.
+- **What happens when we change the setup?** The clock comparisons include primes and composites. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
+- **How far does fine-tuning reach?** The spillover experiment changes one topic and measures how the other topics move. The lesson pairs that setup with a chat-style example, a frozen-kernel prediction, and a leakage map.
+
+## How to read the plots
+
+Training accuracy measures the pairs used for updates. Held-out accuracy measures the reserved pairs. To identify delayed generalization, look for a period when training accuracy is already high and held-out accuracy is still low, followed by a sustained held-out rise. The Results controls use thresholds such as 90% to make runs comparable. The checkpoint times, observation cutoff, and recorded curves provide the context for each threshold crossing. A low or plateaued curve describes the saved training window.
+
+On **Results**, start with the [modulo-59 sweep](results.html#grokking), then open [model depth](results.html#depth-pilot-results), [clock sizes](results.html#modulus-results), [Transformer curves](results.html#transformer-semi-graphs), or [fine-tuning spillover](results.html#spillover). On each chart, check the selected training fraction, richness, metric, and cutoff before comparing results. Teaching examples and recorded experiments have separate labels throughout the tutorial.
+
+## Experiment history and tutorial updates
+
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. This repository holds the three finished tutorial pages. When publishing an update, replace the three HTML files together so the tabs, summaries, and plots stay aligned. Pull or download the latest commit for the current copy.
