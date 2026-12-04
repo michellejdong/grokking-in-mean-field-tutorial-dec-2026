@@ -25,7 +25,7 @@ The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
 
-The [all-clock grid](results.html?clock-range=all#modulus-results) opens with prime and composite sizes visible. A dash marks a setting with no saved run. The [all-clock overlay](results.html#clock-overlay) lets you choose individual clocks, toggle the 5–15 group, or focus on 54–59. Use the same richness, cutoff, and accuracy target to compare peak held-out accuracy and first crossing time.
+The [clock-size phase diagram](results.html?clock-range=all#modulus-results) opens with prime and composite sizes visible. A dash marks a setting with no saved run. The [complete clock table](results.html#modulus-table) opens with every saved richness and seed for the selected clock range. The [all-clock overlay](results.html#clock-overlay) lets you choose clocks and compare peak held-out accuracy and first crossing time at the same richness, cutoff, and target. The [matched richness plots](results.html#clock-richness-comparison) compare richness settings within clocks 10 and 54.
 
 The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
 
@@ -41,4 +41,4 @@ On **Results**, start with the [modulo-59 sweep](results.html#grokking), then op
 
 ## Experiment history and tutorial updates
 
-The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. This repository holds the three finished tutorial pages. When publishing an update, replace the three HTML files together so the tabs, summaries, and plots stay aligned. Pull or download the latest commit for the current copy.
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the three HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
