@@ -21,6 +21,8 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 - **What happens when we change the setup?** The clock comparisons include primes and composites, with larger neighboring pairs 59/60, 61/62, 71/72, and 83/84 at richness γ = 1.25 and 4. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. It includes 80% and 90% training at richness γ = 0.75, 2, and 5. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
 - **How far does fine-tuning reach?** The spillover experiment changes one topic and measures how the other topics move. The lesson pairs that setup with a chat-style example, a frozen-kernel prediction, and a leakage map.
 
+The [higher-richness comparison](results.html#wide-richness-comparison) follows the modulo-59 model at 35% training for γ = 10, 20, 50, and 100. The plots end at each run’s last saved checkpoint, and the table compares scores inside a shared time window for each pair. The main accuracy and Fourier grids include all verified settings in the latest release and mark the interim histories.
+
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
