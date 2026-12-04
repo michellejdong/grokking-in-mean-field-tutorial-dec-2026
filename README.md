@@ -33,6 +33,8 @@ The [expanded two-layer separation sweep](results.html?group=separation-spill#sp
 
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
+The [small-model replay checks](results.html#replay-review) show the uploaded Qwen pilot and weight-decay measurements alongside independent checks. The plots and tables label which measurements came from the supplied archive and which came from the fresh replays.
+
 ## How to read the plots
 
 Training accuracy measures the pairs used for updates. Held-out accuracy measures the reserved pairs. To identify delayed generalization, look for a period when training accuracy is already high and held-out accuracy is still low, followed by a sustained held-out rise. The Results controls use thresholds such as 90% to make runs comparable. The checkpoint times, observation cutoff, and recorded curves provide the context for each threshold crossing. A low or plateaued curve describes the saved training window.
