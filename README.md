@@ -2,6 +2,8 @@
 
 An interactive tutorial on delayed generalization in neural networks. It starts with a pixel classifier, builds up to the mean-field view of training, and uses modular addition to show how learning curves and Fourier features can tell different parts of the same story.
 
+[Open the tutorial on GitHub Pages](https://michellejdong.github.io/grokking-mean-field-tutorial/)
+
 ## Open the tutorial
 
 Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all three HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
@@ -16,7 +18,7 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 - **When does generalization come late?** The main sweep learns `(a + b) mod 59` from a subset of the ordered pairs. The mod 5 lab uses a smaller clock so you can follow the arithmetic by hand. Varying the training fraction and richness lets us compare how quickly training and held-out accuracy rise.
 - **What changes inside the model?** The Fourier panels relate held-out accuracy to the concentration of learned features in frequency space. The inverse participation ratio (IPR) summarizes that concentration. The Fourier and accuracy views can show different measurements from the same run.
-- **What happens when we change the setup?** The clock comparisons include primes and composites. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
+- **What happens when we change the setup?** The clock comparisons include primes and composites. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. It includes 80% and 90% training at richness γ = 0.75, 2, and 5. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
 - **How far does fine-tuning reach?** The spillover experiment changes one topic and measures how the other topics move. The lesson pairs that setup with a chat-style example, a frozen-kernel prediction, and a leakage map.
 
 ## How to read the plots
