@@ -23,11 +23,15 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 The [higher-richness comparison](results.html#wide-richness-comparison) lets you pick a training fraction, choose curves, switch among training accuracy, held-out accuracy, and Fourier IPR, and inspect the last saved checkpoint at a shared cutoff. The main accuracy and Fourier grids show all 70 higher-richness settings, including five interim histories. The [training-cost comparison](results.html#wide-richness-cost) shows both function time and accepted updates to 90% held-out accuracy. The [richness lesson](grokking-mean-field-tutorial.html#richness-limit) gives a worked example of how a large update can overshoot.
 
+The [extreme-richness study at 50% training](results.html#extreme-richness-pilot) compares six settings from γ = 100 through γ = 10,000,000 on the same modulo-59 split. Choose function time or accepted updates on the horizontal axis. The results include a shared 1,279-update cutoff and the rejected update counts for each run.
+
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
 
 The [clock-size phase diagram](results.html?clock-range=all#modulus-results) opens with prime and composite sizes visible. A dash marks a setting with no saved run. The [complete clock table](results.html#modulus-table) opens with every saved richness and seed for the selected clock range and lists the factor pairs for each size. The [all-clock overlay](results.html#clock-overlay) lets you choose clocks and compare peak held-out accuracy and first crossing time at the same richness, cutoff, and target. The [matched richness plots](results.html#clock-richness-comparison) compare richness settings within clocks 10 and 54.
+
+The [matched clock sweep](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/blob/cae2e18509824fff3e6490274c4da0ee129a379b/results/modulus-comparison/high-richness-coverage/REPORT.md) covers all 41 measured clock sizes at γ = 5 and γ = 10. By τ = 10,000, 13 clocks reached 90% held-out accuracy at γ = 5 and 15 reached it at γ = 10.
 
 The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
 
