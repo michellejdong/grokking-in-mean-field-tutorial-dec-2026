@@ -31,6 +31,8 @@ Choose function time or accepted updates on the horizontal axis. Checkpoint bars
 
 Both [γ = 10 continuations](results.html#wide-richness-extended-windows) reached τ = 50,000 with 100% training accuracy. At 30% training, held-out accuracy finished at 1.60% after 1,045,109 accepted updates. At 35% training, it finished at 23.33% after 1,202,488 accepted updates. Results shows each original τ = 10,000 history alongside its continuation.
 
+The γ = 20 continuation at 30% training also reached τ = 50,000. It finished with 100% training and 4.19% held-out accuracy after 1,927,784 accepted updates. At the same cutoff, γ = 10 had 1.60% held-out accuracy. See the [verified histories](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/blob/971c9f07200d1e75b0f33540539f415d5ef8a1b2/results/high-richness-wide-sweep/manifest.csv).
+
 Another 30%-training run, at γ = 50, ended its original τ = 10,000 window at 49.82% held-out accuracy. After resuming from those weights, the first new saved checkpoint reached 100% held-out at τ ≈ 10,315 and 1,073,040 total accepted updates. The original window and the ongoing continuation each have their own curve in Results. [Run histories and verification](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/tree/0fdf59dc66707160e9fc18a9d3069a80caff4c78/results/high-richness-wide-sweep)
 
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
@@ -48,6 +50,12 @@ The [expanded two-layer separation sweep](results.html?group=separation-spill#sp
 The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
 
 The [Transformer lesson](grokking-mean-field-tutorial.html#transformer-lesson) animates weight shrinkage. [Transformer weight-decay results](results.html#transformer-weight-decay-grokking) compare recorded runs with and without decay, including the training fractions, richness settings, checkpoint times, and fresh replays. The [small language model lesson](grokking-mean-field-tutorial.html#small-language-model) follows the capital-city fine-tune step by step. [Qwen results](results.html#replay-review) compare measured and frozen-kernel leakage for all ten evaluation topics and show the independent replay.
+
+## Read the new comparisons
+
+The [mean-field comparison](grokking-mean-field-tutorial.html#mean-field-theories) explains why the project uses the two-layer particle model. Follow [the code and equations](grokking-mean-field-tutorial.html#mean-field-code), [the richness animation](grokking-mean-field-tutorial.html#richness-motion), and the [Wasserstein density and flux explorer](grokking-mean-field-tutorial.html#wasserstein-flow). [Gradient-flow Results](results.html#gradient-flow) show the 240-neuron direction run and all 14 numerical replays across widths from 64 to 4,096.
+
+The [accuracy phase grid](results.html#grokking) shades successful runs by the first crossing in function time or accepted updates. The [power-law explorer](results.html#waiting) uses the same modulo-59 checkpoints, and the [Fourier timeline](results.html#grokking-anatomy) puts both accuracies and IPR on one chart. The [Transformer overlay](results.html#transformer-decay-overlay) and [leakage comparison](results.html#spillover-kernel-comparison) let you switch among recorded run groups. [From the toy model to an LLM](grokking-mean-field-tutorial.html#toy-to-llm) traces the spillover readout from synthetic topics to the Qwen adapter.
 
 ## How to read the plots
 
