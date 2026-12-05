@@ -6,7 +6,7 @@ An interactive tutorial on delayed generalization in neural networks. It starts 
 
 ## Open the tutorial
 
-Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all four HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all five HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
 
 | Page | What you’ll find |
 | --- | --- |
@@ -14,6 +14,7 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 | [Content](grokking-mean-field-tutorial.html) | The main lesson, with worked pixel and digit examples, equations and definitions, a particle cloud, the Fourier explanation, and a walkthrough of fine-tuning spillover. |
 | [Results](results.html) | Recorded run histories and parameter grids. Browse phase diagrams, compare model depths and clock sizes, inspect Fourier concentration, and explore Transformer and spillover experiments. |
 | [Important Notes](important-notes.html) | Function time, update counts, and adaptive step sizes. Try the stability rule, watch a step overshoot and retry, and compare clock sizes at a matched cutoff. |
+| [Future Directions](future-directions.html) | Eight concrete cases for why grokking matters to AI safety, ten directions at the research frontier, ten proposed experiments, and ten mathematical and physical directions. |
 
 ## What the experiments ask
 
@@ -24,7 +25,9 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 The [higher-richness comparison](results.html#wide-richness-comparison) lets you pick a training fraction, choose curves, switch among training accuracy, held-out accuracy, and Fourier IPR, and inspect the last saved checkpoint at a shared cutoff. The main accuracy and Fourier grids show all 70 higher-richness settings. The [longer-window comparison](results.html#wide-richness-extended-windows) shows the original windows alongside later checkpoints. The [training-cost comparison](results.html#wide-richness-cost) shows both function time and accepted updates to 90% held-out accuracy. The [richness lesson](grokking-mean-field-tutorial.html#richness-limit) gives a worked example of how a large update can overshoot.
 
-The [richness study at 50% training](results.html#extreme-richness-pilot) compares recorded settings on the same modulo-59 split, including wide-sweep references at γ = 0.1, γ = 1, and γ = 10. Choose function time or accepted updates on the horizontal axis. Checkpoint bars match the curve colors. The results table shows the updates to 90% training and held-out accuracy, the total accepted and rejected updates, and the shared 1,279-update cutoff. Interim rows show how far a run progressed at its latest verified checkpoint. The [70% training curves](results.html#wide-richness-cost) and [longer-window curves](results.html#wide-richness-extended-windows) also have adjustable cutoffs.
+The [richness study at 50% training](results.html#extreme-richness-pilot) compares 13 completed settings from γ = 100 to γ = 10,000,000,000 on the same modulo-59 split, alongside the wide-sweep references at γ = 0.1, γ = 1, and γ = 10. All 13 finished at 100% held-out. The highest richness first crossed 90% at τ ≈ 5.399e-9 after 13,082 accepted updates, then finished at τ ≈ 1.620e-8 after 519,740 accepted updates. [Run histories and verification](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/tree/a8ef3b90caec3e0aec585a9f82c2cde97b51cb18/results/mod59-extreme-richness)
+
+Choose function time or accepted updates on the horizontal axis. Checkpoint bars match the curve colors. The results table shows the updates to 90% training and held-out accuracy, the final function time, the total accepted and rejected updates, and the shared 1,279-update cutoff. The [70% training curves](results.html#wide-richness-cost) and [longer-window curves](results.html#wide-richness-extended-windows) also have adjustable cutoffs.
 
 The first [longer-window continuation](results.html#wide-richness-extended-windows), at 30% training and γ = 10, reached τ = 50,000 after 1,045,109 accepted updates. It ended at 100% training accuracy and 1.60% held-out accuracy. Its held-out peak was 1.85%. The view includes its original τ = 10,000 curve alongside the extension.
 
@@ -58,4 +61,4 @@ On **Results**, start with the [modulo-59 sweep](results.html#grokking), then op
 
 ## Experiment history and tutorial updates
 
-The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the four HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the five HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
