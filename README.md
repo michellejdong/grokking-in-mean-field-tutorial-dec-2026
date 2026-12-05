@@ -6,15 +6,20 @@ An interactive tutorial on delayed generalization in neural networks. It starts 
 
 ## Open the tutorial
 
-Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all five HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all six HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
 
 | Page | What you’ll find |
 | --- | --- |
 | [Outline](outline.html) | The research question, the experiment procedure, a short animated overview, and examples of other tasks researchers have used to study grokking. |
 | [Content](grokking-mean-field-tutorial.html) | The main lesson, with worked pixel and digit examples, equations and definitions, a particle cloud, the Fourier explanation, and a walkthrough of fine-tuning spillover. |
 | [Results](results.html) | Recorded run histories and parameter grids. Browse phase diagrams, compare model depths and clock sizes, inspect Fourier concentration, and explore Transformer and spillover experiments. |
-| [Important Notes](important-notes.html) | Function time, update counts, and adaptive step sizes. Try the stability rule, watch a step overshoot and retry, and compare clock sizes at a matched cutoff. |
+| [Important Notes](important-notes.html) | An interactive [guide to 18 quantities](important-notes.html#bigger-or-smaller) explains when to aim higher, lower, or near a reference value. Try the stability rule, watch a step overshoot and retry, and compare clock sizes at a matched cutoff. |
 | [Future Directions](future-directions.html) | Eight concrete cases for why grokking matters to AI safety, ten directions at the research frontier, ten proposed experiments, and ten mathematical and physical directions. |
+| [Slides](slides.html) | A 30-minute presentation of the experiments, with interactive figures, definitions, speaker notes, and an optional appendix. |
+
+## Present the tutorial
+
+Open [Slides on the personal site](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/) or open `slides.html` offline. Choose the slides for your talk, switch between light and dark backgrounds, and edit the text and speaker notes on the page. Your choices are saved in the current browser. Download an edited HTML copy to present it on another computer. The figures and their data travel with the file.
 
 ## What the experiments ask
 
@@ -69,4 +74,4 @@ On **Results**, start with the [modulo-59 sweep](results.html#grokking), then op
 
 ## Experiment history and tutorial updates
 
-The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the five HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the six HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
