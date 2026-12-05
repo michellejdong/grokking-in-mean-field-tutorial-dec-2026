@@ -21,6 +21,10 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 Open [Slides on the personal site](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/) or open `slides.html` offline. Choose the slides for your talk, switch between light and dark backgrounds, and edit the text and speaker notes on the page. Your choices are saved in the current browser. Download an edited HTML copy to present it on another computer. The figures and their data travel with the file.
 
+The main talk contains 40 slides and totals 30 minutes. The [annotated bibliography](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#sources) has 19 clickable primary sources across 10 additional slides. Each citation explains the published finding and its use in the talk. Eight optional appendix slides include the independent [attention-head weight-decay replay](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#attention-decay-pair).
+
+Open the [phase-sweep table](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#phase-sweep-table) to search or sort all 252 settings, export rows, and inspect the saved checkpoints for a run. Compare two trajectories at the same function time or accepted-update count. In the [toy-to-Qwen comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#toy-to-qwen-table), the four conclusions link to the full topic measurements, kernel predictions, and replay tables. Choose **Full data table** beside a result figure to inspect its underlying values.
+
 ## What the experiments ask
 
 - **When does generalization come late?** The main sweep learns `(a + b) mod 59` from a subset of the ordered pairs. The mod 5 lab uses a smaller clock so you can follow the arithmetic by hand. Varying the training fraction and richness lets us compare how quickly training and held-out accuracy rise.
