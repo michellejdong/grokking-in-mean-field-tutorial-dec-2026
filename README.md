@@ -1,0 +1,54 @@
+# Grokking in Mean Field Tutorial · Dec 2026
+
+An interactive tutorial on delayed generalization in neural networks. It starts with a pixel classifier, builds up to the mean-field view of training, and uses modular addition to show how learning curves and Fourier features can tell different parts of the same story.
+
+[Open the tutorial on GitHub Pages](https://michellejdong.github.io/grokking-mean-field-tutorial/)
+
+## Open the tutorial
+
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all three HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+
+| Page | What you’ll find |
+| --- | --- |
+| [Outline](outline.html) | The research question, the experiment procedure, a short animated overview, and examples of other tasks researchers have used to study grokking. |
+| [Content](grokking-mean-field-tutorial.html) | The main lesson, with worked pixel and digit examples, equations and definitions, a particle cloud, the Fourier explanation, and a walkthrough of fine-tuning spillover. |
+| [Results](results.html) | Recorded run histories and parameter grids. Browse phase diagrams, compare model depths and clock sizes, inspect Fourier concentration, and explore Transformer and spillover experiments. |
+
+## What the experiments ask
+
+- **When does generalization come late?** The main sweep learns `(a + b) mod 59` from a subset of the ordered pairs. The mod 5 lab uses a smaller clock so you can follow the arithmetic by hand. Varying the training fraction and richness lets us compare how quickly training and held-out accuracy rise.
+- **What changes inside the model?** The Fourier panels relate held-out accuracy to the concentration of learned features in frequency space. The inverse participation ratio (IPR) summarizes that concentration. The Fourier and accuracy views can show different measurements from the same run.
+- **What happens when we change the setup?** The clock comparisons include primes and composites, with larger neighboring pairs 59/60, 61/62, 71/72, and 83/84 at richness γ = 1.25 and 4. The depth comparison shows training and held-out curves for two, three, and four learned layers, with a shared time window and an Accuracy/Loss control. It includes 80% and 90% training at richness γ = 0.75, 2, and 5. Transformer panels also show runs that improved substantially and plateaued below the main accuracy target.
+- **How far does fine-tuning reach?** The spillover experiment changes one topic and measures how the other topics move. The lesson pairs that setup with a chat-style example, a frozen-kernel prediction, and a leakage map.
+
+The [higher-richness comparison](results.html#wide-richness-comparison) lets you pick a training fraction, choose curves, switch among training accuracy, held-out accuracy, and Fourier IPR, and inspect the last saved checkpoint at a shared cutoff. The main accuracy and Fourier grids show all 70 higher-richness settings. The [longer-window comparison](results.html#wide-richness-extended-windows) shows the original windows alongside later checkpoints. The [training-cost comparison](results.html#wide-richness-cost) shows both function time and accepted updates to 90% held-out accuracy. The [richness lesson](grokking-mean-field-tutorial.html#richness-limit) gives a worked example of how a large update can overshoot.
+
+The [richness study at 50% training](results.html#extreme-richness-pilot) compares recorded settings on the same modulo-59 split, including wide-sweep references at γ = 0.1, γ = 1, and γ = 10. Choose function time or accepted updates on the horizontal axis. Checkpoint bars match the curve colors. The results table shows the updates to 90% training and held-out accuracy, the total accepted and rejected updates, and the shared 1,279-update cutoff. Interim rows show how far a run progressed at its latest verified checkpoint. The [70% training curves](results.html#wide-richness-cost) and [longer-window curves](results.html#wide-richness-extended-windows) also have adjustable cutoffs.
+
+The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
+
+The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
+
+The [clock-size phase diagram](results.html?clock-range=all#modulus-results) opens with prime and composite sizes visible. A dash marks a setting with no saved run. The [complete clock table](results.html#modulus-table) opens with every saved richness and seed for the selected clock range and lists the factor pairs for each size. The [all-clock overlay](results.html#clock-overlay) lets you choose clocks and compare peak held-out accuracy and first crossing time at the same richness, cutoff, and target. The [matched richness plots](results.html#clock-richness-comparison) compare richness settings within clocks 10 and 54.
+
+The [matched clock sweep](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/blob/cae2e18509824fff3e6490274c4da0ee129a379b/results/modulus-comparison/high-richness-coverage/REPORT.md) covers all 41 measured clock sizes at γ = 5 and γ = 10. By τ = 10,000, 13 clocks reached 90% held-out accuracy at γ = 5 and 15 reached it at γ = 10.
+
+The [spillover explorer](results.html#spillover) includes a color key for topics and line styles for matched seeds. Use its checkboxes to isolate a curve or compare several. The [topic separation lesson](grokking-mean-field-tutorial.html#spillover-topic-distance) explains the distance with examples about movies, pets, sports, and music.
+
+The [expanded two-layer separation sweep](results.html?group=separation-spill#spillover) includes verified measurements at r = 5, 7, and 8. The grid shows the number of saved runs for each setting and links to the experiment manifest.
+
+The [longer depth comparison](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?depth-window=long#depth-pilot-results) follows two-, three-, and four-layer networks at 90% training and γ = 5. The original comparison is still available in the same selector.
+
+The [Transformer lesson](grokking-mean-field-tutorial.html#transformer-lesson) animates weight shrinkage. [Transformer weight-decay results](results.html#transformer-weight-decay-grokking) compare recorded runs with and without decay, including the training fractions, richness settings, checkpoint times, and fresh replays. The [small language model lesson](grokking-mean-field-tutorial.html#small-language-model) follows the capital-city fine-tune step by step. [Qwen results](results.html#replay-review) compare measured and frozen-kernel leakage for all ten evaluation topics and show the independent replay.
+
+## How to read the plots
+
+Training accuracy measures the pairs used for updates. Held-out accuracy measures the reserved pairs. To identify delayed generalization, look for a period when training accuracy is already high and held-out accuracy is still low, followed by a sustained held-out rise. The Results controls use thresholds such as 90% to make runs comparable. The checkpoint times, observation cutoff, and recorded curves provide the context for each threshold crossing. A low or plateaued curve describes the saved training window.
+
+In the Results tables, accuracy bars fill at 100%. Blue time bars use a logarithmic scale with a labeled maximum per table. An amber bar marks a negative value. The number in each cell gives the displayed measurement.
+
+On **Results**, start with the [modulo-59 sweep](results.html#grokking), then open [model depth](results.html#depth-pilot-results), [clock sizes](results.html#modulus-results), [neighboring primes and composites](results.html#modulus-neighbors), [Transformer curves](results.html#transformer-semi-graphs), or [fine-tuning spillover](results.html#spillover). On each chart, check the selected training fraction, richness, metric, and cutoff before comparing results. Teaching examples and recorded experiments have separate labels throughout the tutorial.
+
+## Experiment history and tutorial updates
+
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the three HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
