@@ -6,13 +6,14 @@ An interactive tutorial on delayed generalization in neural networks. It starts 
 
 ## Open the tutorial
 
-Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all three HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all four HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
 
 | Page | What you’ll find |
 | --- | --- |
 | [Outline](outline.html) | The research question, the experiment procedure, a short animated overview, and examples of other tasks researchers have used to study grokking. |
 | [Content](grokking-mean-field-tutorial.html) | The main lesson, with worked pixel and digit examples, equations and definitions, a particle cloud, the Fourier explanation, and a walkthrough of fine-tuning spillover. |
 | [Results](results.html) | Recorded run histories and parameter grids. Browse phase diagrams, compare model depths and clock sizes, inspect Fourier concentration, and explore Transformer and spillover experiments. |
+| [Important Notes](important-notes.html) | Function time, update counts, and adaptive step sizes. Try the stability rule, watch a step overshoot and retry, and compare clock sizes at a matched cutoff. |
 
 ## What the experiments ask
 
@@ -47,8 +48,10 @@ Training accuracy measures the pairs used for updates. Held-out accuracy measure
 
 In the Results tables, accuracy bars fill at 100%. Blue time bars use a logarithmic scale with a labeled maximum per table. An amber bar marks a negative value. The number in each cell gives the displayed measurement.
 
+Plots that have saved update counts offer separate function-time and accepted-update cutoffs. The checkpoint tables show both coordinates for the selected checkpoint. Click **Complete clock run table** to fold or reopen it. [Important Notes](important-notes.html) gives the formulas and a visual explanation of the trainer’s rule.
+
 On **Results**, start with the [modulo-59 sweep](results.html#grokking), then open [model depth](results.html#depth-pilot-results), [clock sizes](results.html#modulus-results), [neighboring primes and composites](results.html#modulus-neighbors), [Transformer curves](results.html#transformer-semi-graphs), or [fine-tuning spillover](results.html#spillover). On each chart, check the selected training fraction, richness, metric, and cutoff before comparing results. Teaching examples and recorded experiments have separate labels throughout the tutorial.
 
 ## Experiment history and tutorial updates
 
-The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the three HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the four HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
