@@ -26,6 +26,8 @@ The [higher-richness comparison](results.html#wide-richness-comparison) lets you
 
 The [richness study at 50% training](results.html#extreme-richness-pilot) compares recorded settings on the same modulo-59 split, including wide-sweep references at γ = 0.1, γ = 1, and γ = 10. Choose function time or accepted updates on the horizontal axis. Checkpoint bars match the curve colors. The results table shows the updates to 90% training and held-out accuracy, the total accepted and rejected updates, and the shared 1,279-update cutoff. Interim rows show how far a run progressed at its latest verified checkpoint. The [70% training curves](results.html#wide-richness-cost) and [longer-window curves](results.html#wide-richness-extended-windows) also have adjustable cutoffs.
 
+The first [longer-window continuation](results.html#wide-richness-extended-windows), at 30% training and γ = 10, reached τ = 50,000 after 1,045,109 accepted updates. It ended at 100% training accuracy and 1.60% held-out accuracy. Its held-out peak was 1.85%. The view includes its original τ = 10,000 curve alongside the extension.
+
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
