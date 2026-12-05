@@ -28,6 +28,8 @@ The [richness study at 50% training](results.html#extreme-richness-pilot) compar
 
 The first [longer-window continuation](results.html#wide-richness-extended-windows), at 30% training and γ = 10, reached τ = 50,000 after 1,045,109 accepted updates. It ended at 100% training accuracy and 1.60% held-out accuracy. Its held-out peak was 1.85%. The view includes its original τ = 10,000 curve alongside the extension.
 
+Another 30%-training run, at γ = 50, ended its original τ = 10,000 window at 49.82% held-out accuracy. After resuming from those weights, the first new saved checkpoint reached 100% held-out at τ ≈ 10,315 and 1,073,040 total accepted updates. The original window and the ongoing continuation each have their own curve in Results. [Run histories and verification](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/tree/4a74cc4b58473a2deb52eacfadecb82d5c725a46/results/high-richness-wide-sweep)
+
 The [47/48 and 53/54 comparisons](https://michellejdong.github.io/grokking-mean-field-tutorial/results/?clock-pairs=mid#modulus-neighbors) include richness γ = 5 and 10 alongside 1.25 and 4. Choose a richness and a shared observation window to compare the measured curves for each pair.
 
 The [clock follow-ups](results.html#clock-followups) extend the 71/72 experiment to function time 20,000 and compare the odd prime 73 with the odd composite 75. View held-out accuracy and score loss within each shared observation window or across each run’s full saved history.
