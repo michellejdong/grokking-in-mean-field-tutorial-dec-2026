@@ -8,7 +8,7 @@ The [Transformer primer](grokking-mean-field-tutorial.html#transformer-primer) c
 
 ## Open the tutorial
 
-Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all six HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
+Download the repository using **Code → Download ZIP**, extract it, and open `grokking-mean-field-tutorial.html` in a browser. You can also clone the repository and open the same file. Keep all seven HTML files in one folder so the navigation tabs can find the other pages. The animations, labs, plots, and tables run locally in the browser. Links to papers and source data open online.
 
 | Page | What you’ll find |
 | --- | --- |
@@ -18,8 +18,11 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 | [Important Notes](important-notes.html) | An interactive [guide to 18 quantities](important-notes.html#bigger-or-smaller) explains when to aim higher, lower, or near a reference value. Try the stability rule, watch a step overshoot and retry, and compare clock sizes at a matched cutoff. |
 | [Future Directions](future-directions.html) | Eight concrete cases for why grokking matters to AI safety, ten directions at the research frontier, ten proposed experiments, and ten mathematical and physical directions. |
 | [Slides](slides.html) | A 30-minute presentation of the experiments, with interactive figures, definitions, speaker notes, and an optional appendix. |
+| [Presentation](presentation.html) | An editable class talk organized around the project outline, with its own slide selections, notes, and download. |
 
 ## Present the tutorial
+
+Open the [class Presentation](https://michellejdong.github.io/grokking-mean-field-tutorial/presentation/) to revise the talk slide by slide. **Edit** saves changes in this browser. **Download** makes a portable HTML copy with your edits. Presentation and Slides save their edits independently.
 
 Open [Slides on the personal site](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/) or open `slides.html` offline. Choose the slides for your talk, switch between light and dark backgrounds, and edit the text and speaker notes on the page. Your choices are saved in the current browser. Download an edited HTML copy to present it on another computer. The figures, run data, and mathematical fonts travel with the file. In **Edit**, write inline equations inside `\( … \)` and display equations inside `\[ … \]`. The presentation typesets both offline.
 
@@ -98,4 +101,4 @@ On **Results**, start with the [modulo-59 sweep](results.html#grokking), then op
 
 ## Experiment history and tutorial updates
 
-The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the six HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
+The [experiment repository](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) holds the experiment code, recorded run histories, and reports. Results pages link to the relevant source revisions where available. For each verified release, load the new runs into the matching collections. The completed wide sweep uses the fixed modulo-59 protocol. The other clock sizes appear in the clock-size phase diagram, complete table, and overlay. Replace the seven HTML files together in this repository and on the tutorial site to keep the summaries and plots aligned.
