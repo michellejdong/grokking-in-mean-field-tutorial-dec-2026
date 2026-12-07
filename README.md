@@ -2,6 +2,8 @@
 
 An interactive tutorial on delayed generalization in neural networks. It starts with a pixel classifier, builds up to the mean-field view of training, and uses modular addition to show how learning curves and Fourier features can tell different parts of the same story.
 
+The [Transformer primer](grokking-mean-field-tutorial.html#transformer-primer) compares attention layouts and lets you inspect trained heads. The [modulo-23 prediction table](results.html#transformer-reversal-results) shows which of the 159 held-out inputs each run solved, including both orders of the same addition. In Slides, [change the weight decay](slides.html#weight-decay-step) before comparing Transformer accuracy, or open the [two reversed-addition examples](slides.html#reversed-pair-test).
+
 [Open the tutorial on GitHub Pages](https://michellejdong.github.io/grokking-mean-field-tutorial/)
 
 ## Open the tutorial
@@ -21,7 +23,7 @@ Download the repository using **Code → Download ZIP**, extract it, and open `g
 
 Open [Slides on the personal site](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/) or open `slides.html` offline. Choose the slides for your talk, switch between light and dark backgrounds, and edit the text and speaker notes on the page. Your choices are saved in the current browser. Download an edited HTML copy to present it on another computer. The figures, run data, and mathematical fonts travel with the file. In **Edit**, write inline equations inside `\( … \)` and display equations inside `\[ … \]`. The presentation typesets both offline.
 
-The main talk contains 45 slides and totals 30 minutes. The [annotated bibliography](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#sources) has 20 clickable primary sources across 10 additional slides. Each citation explains the published finding and its use in the talk. Eight optional appendix slides include the independent [attention-head weight-decay replay](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#attention-decay-pair).
+The main talk contains 46 slides and totals about 31 minutes. The [annotated bibliography](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#sources) has 20 clickable primary sources across 10 additional slides. Each citation explains the published finding and its use in the talk. Eight optional appendix slides include the independent [attention-head weight-decay replay](https://michellejdong.github.io/grokking-mean-field-tutorial/slides/#attention-decay-pair).
 
 On [the input slide](slides.html#clock-split), choose two clock numbers to see their one-hot vectors and the correct sum. Each input has one active position. On [the richness slide](slides.html#richness-regimes), compare the fitted curve and the movement of individual neurons as you change γ. Both networks start with the same neurons and fit the same target.
 
