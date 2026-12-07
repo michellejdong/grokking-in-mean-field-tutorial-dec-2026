@@ -1,5 +1,7 @@
 # Grokking in Mean Field Tutorial · Dec 2026
 
+[Transformer weight-decay checks](https://michellejdong.github.io/grokking-mean-field-tutorial/results/#transformer-seed-check) compare four-head and 256-head models on a second split. [Qwen capital-city checks](https://michellejdong.github.io/grokking-mean-field-tutorial/results/#qwen-seed-check) compare two adapter richness settings at the same update on ten evaluation topics.
+
 <!-- clock-study-guide:start -->
 The [clock-size phase diagram](results.html?clock-range=53-to-62#clock-size-phase-diagram) has **60/60 priority settings** for p = 53–62 and **248/410 settings** across all 41 clocks at seed 0. The common training fraction is 40%. Gray cells identify missing or short observations. Move the time or accepted-update slider to read the first crossing and the best held-out accuracy at that budget. The full table includes initialization, time and update count at the peak, and the native endpoint. [Experiment, figure, and downloadable data](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/blob/00cc5dd688f8ac330b13a15f9cadac10817a0f65/results/modulus-comparison/phase-coverage/README.md)
 <!-- clock-study-guide:end -->
