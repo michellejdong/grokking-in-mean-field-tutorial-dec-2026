@@ -1,5 +1,9 @@
 # Grokking in Mean Field Tutorial · Dec 2026
 
+<!-- clock-study-guide:start -->
+The [clock-size phase diagram](results.html?clock-range=53-to-62#clock-size-phase-diagram) has **31/60 priority settings** for p = 53–62 and **192/410 settings** across all 41 clocks at seed 0. The common training fraction is 40%. Gray cells identify missing or short observations. Move the time or accepted-update slider to read the first crossing and the best held-out accuracy at that budget. The full table includes initialization, time and update count at the peak, and the native endpoint. [Experiment, figure, and downloadable data](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs/blob/804e0ff74738106b895e6bb9ed48715e2662fa5e/results/modulus-comparison/phase-coverage/README.md)
+<!-- clock-study-guide:end -->
+
 An interactive tutorial on delayed generalization in neural networks. It starts with a pixel classifier, builds up to the mean-field view of training, and uses modular addition to show how learning curves and Fourier features can tell different parts of the same story.
 
 The [Transformer primer](grokking-mean-field-tutorial.html#transformer-primer) compares attention layouts and lets you inspect trained heads. The [modulo-23 prediction table](results.html#transformer-reversal-results) shows which of the 159 held-out inputs each run solved, including both orders of the same addition. In Slides, [change the weight decay](slides.html#weight-decay-step) before comparing Transformer accuracy, or open the [two reversed-addition examples](slides.html#reversed-pair-test).
