@@ -1,5 +1,7 @@
 # Grokking in Mean Field Tutorial · Dec 2026
 
+The [BlueDot project writeup](https://michellejdong.github.io/grokking-mean-field-tutorial/writeup/) summarizes the Fourier signal audit and the Qwen fine-tuning pilot with figures, research context, and links to the run data.
+
 [Transformer weight-decay checks](https://michellejdong.github.io/grokking-mean-field-tutorial/results/#transformer-seed-check) compare four-head and 256-head models on a second split. [Qwen capital-city checks](https://michellejdong.github.io/grokking-mean-field-tutorial/results/#qwen-seed-check) compare two adapter richness settings at the same update on ten evaluation topics.
 
 <!-- clock-study-guide:start -->
